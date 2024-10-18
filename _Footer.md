@@ -1,2 +1,2 @@
-[UNICORN DepthCache Cluster for Binance](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-depthcache-cluster is an open source project which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
+[UNICORN DepthCache Cluster for Binance](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-depthcache-cluster) is an open source project which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
 [this guide](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-depthcache-cluster/blob/master/CONTRIBUTING.md).
