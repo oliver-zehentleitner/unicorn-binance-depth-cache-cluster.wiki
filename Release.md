@@ -9,5 +9,4 @@
     - https://github.com/LUCIT-Systems-and-Development/unicorn-binance-depth-cache-cluster/actions/workflows/gh_release.yml
 5. `./dev/docker/release.sh`
 6. Check Docker Images in Harbor
-7. set Version in `dev/helm/lucit-ubdcc/Chart.yaml`
-8. `./dev/helm/release.sh`
+7. `./dev/helm/release.sh`
