@@ -28,6 +28,3 @@
     F)    
 
     - https://github.com/oliver-zehentleitner/unicorn-binance-depth-cache-cluster/actions/workflows/helm_release.yml
-
-5. Add dev version
-6. Commit
