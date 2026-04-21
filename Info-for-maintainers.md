@@ -1,6 +1,5 @@
 1. `./dev/set_version.py X.X.X`
 2. `./dev/sphinx/create_docs.sh`
-3. Remove dev version
 3. Commit
 4. Create Modules
 
