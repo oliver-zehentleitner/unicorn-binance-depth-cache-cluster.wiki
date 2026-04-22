@@ -1,2 +1,2 @@
-[UNICORN DepthCache Cluster for Binance](https://github.com/oliver-zehentleitner/unicorn-binance-depthcache-cluster) is an open source project which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
-[this guide](https://github.com/oliver-zehentleitner/unicorn-binance-depthcache-cluster/blob/master/CONTRIBUTING.md).
+[UNICORN DepthCache Cluster for Binance](https://github.com/oliver-zehentleitner/unicorn-binance-depth-cache-cluster) and all other tools of the [UNICORN Binance Suite](https://github.com/oliver-zehentleitner/unicorn-binance-suite) are open source projects which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
+[this guide](https://github.com/oliver-zehentleitner/unicorn-binance-depth-cache-cluster/blob/master/CONTRIBUTING.md).
